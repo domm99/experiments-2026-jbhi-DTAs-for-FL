@@ -1,3 +1,42 @@
+## [1.11.0](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/compare/1.10.0...1.11.0) (2026-12-02)
+
+### Features
+
+* add the dataset preprocessing script ([76f9f06](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/commit/76f9f060b0686130e69ba92f158fdff341de3c54))
+* budget-matched local baseline with per-DTA retraining ([4da2c4e](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/commit/4da2c4e243178a93854b84b7a82609af3d5d6ae4))
+* log the training work of every retraining event ([3b7dd91](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/commit/3b7dd912924038fd5af96fcaf446bd48ecd5968b))
+* make personalization configurable ([168a50a](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/commit/168a50afeb74ea497a80e956ea8b5469a8f37688))
+* sticky drift flags and population-aware quorum ([47f4224](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/commit/47f42248fdb86fa007c6a66b94848cf8f8bce74c))
+
+### Bug Fixes
+
+* count only error increases as ADWIN degradation ([f10e990](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/commit/f10e990d626b25681bc334155f90b719f138969e))
+* deploy the shared model also to DTAs that did not train ([943cf48](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/commit/943cf48ca78858bceb74adbc9d5da5f7664359d6))
+* keep the data of inactive patients in the DTA data set ([2361241](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/commit/2361241f628eb5fe5cd46358180f61f20a33c9c4))
+* macro-average metrics only over the classes that occur ([c894e49](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/commit/c894e49293552d3521bebe3916a1c924596b5483))
+* never mix results of different runs ([c415236](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/commit/c4152368850add6823d51d5e29e675775c869336))
+* pick a random subset of patients for capped hospitals ([b82ef9d](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/commit/b82ef9d16e03a78a4298d56bc92a7312cfee2b88))
+* run the experiments of this project with docker compose ([cbef5fe](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/commit/cbef5fea64cd0c7d849ca98081bc9d29fdb2d00b))
+* start every federated round from the global model ([d215c60](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/commit/d215c60bbcda789b1b96d761ab8fe91e4e88efe3))
+* train on all observable data and never use unobservable labels ([c036ea6](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/commit/c036ea6ccd5c06f0b7c9b5f6d047db2a9e467f90))
+
+### Documentation
+
+* describe dataset preparation, configuration and outputs ([60d579d](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/commit/60d579de9425c5e02717a2776de7513527721f34))
+
+### Tests
+
+* add end-to-end simulation smoke tests ([d7f7c39](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/commit/d7f7c3986d42c8fb9390b754363e83d5ea7a704f))
+
+### General maintenance
+
+* add configuration files for the paper experiments ([42ae1d4](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/commit/42ae1d45cb9b635910e7aac4ff4aadd4941ee61f))
+* **release:** update .env versions to 1.10.0 [skip ci] ([bc1690b](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/commit/bc1690b0c5eb211a1d4f10ce233a1c12b153940e))
+
+### Refactoring
+
+* drive experiments from a TOML config ([fada9bd](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/commit/fada9bd1dd416dd233396f41f7d914440eed5781))
+
 ## [1.10.0](https://github.com/domm99/experiments-2026-jbhi-DTAs-for-FL/compare/1.9.0...1.10.0) (2026-10-28)
 
 ### Features
